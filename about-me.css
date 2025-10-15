@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap'); 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins' , sans-serif;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    color: #031540;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #00abf0;
+}
+
+.home {
+    height: 100vh;
+    background: linear-gradient(-90deg, #031540 65%, #ffffff 35%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.home-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 500px;
+    background: #031540;
+    border-radius: 50%;
+    border: 25px solid #fff;
+    outline: 25px solid #031540;
+}
+
+.home-image img {
+    position: relative;
+    bottom: 22px;
+    max-width: 300px;
+
+}
+
+.home-content {
+    max-width: 600px;
+    color: #fff;
+    flex: 1;
+    max-height: 100vh;
+    overflow-y: auto; /* scroll vertikal jika konten panjang */
+    padding: 40px;
+}
+
+.home-content h1 {
+    font-size: 33px;
+    line-height: 1.2;
+    text-align: left;
+    margin-bottom: 10px; 
+    color: #00abf0;
+}
+
+.home-content p {
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.home-content h2 {
+    color: #00abf0;
+}
+
+.home-content {
+    /* ...existing code... */
+    scrollbar-width: none;        /* Firefox */
+    -ms-overflow-style: none;     /* IE 10+ */
+}
+.home-content::-webkit-scrollbar {
+    display: none;                /* Chrome, Safari, Opera */
+}
+
+/* Buat home-content seperti box/card */
+.home-content {
+    background: #031540;
+    color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 24px rgba(3,21,64,0.12);
+    padding: 40px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.home-content h1,
+.home-content h2,
+.home-content p,
+.home-content ul {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.home-content {
+  max-width: 600px;
+  color: #fff;
+  flex: 1;
+  padding: 40px;
+  background: #031540;
+  border-radius: 20px;
+  box-shadow: 0 4px 24px rgba(3,21,64,0.12);
+  max-height: 80vh;
+  overflow-y: auto;                 
+  -webkit-overflow-scrolling: touch; 
+  animation: slideInUp 1s ease-out;
+}
+
+.home-content::-webkit-scrollbar {
+  width: 0;         
+  height: 0;
+  background: transparent;
+}
+.home-content {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;     
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
